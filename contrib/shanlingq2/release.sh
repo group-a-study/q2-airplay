@@ -25,9 +25,9 @@ echo "$src" > "$r/SOURCE"
 echo "$tag" > "$r/TAG"
 {
     echo "AirPlay for Q2 Pod: what the Q2 plays, on an AirPlay speaker (Sonos, HomePod, Apple TV, AirPlay 1"
-    echo "speakers), chosen from Now Playing's AirPlay button. Needs a Q2 Pod build with AirPlay. See README.md."
+    echo "speakers), chosen on Now Playing's ⋯ page. Needs a Q2 Pod build with AirPlay. See README.md."
     echo
-    echo "Install: **System settings → Apps → AirPlay**, or unzip to the card's root with the Q2 off."
+    echo "Install: **Library → App Store → AirPlay** (older builds: System settings → Apps), or unzip to the card's root with the Q2 off."
     echo
     echo "Built from $src. cliairplay's sources: .airplay/SOURCES in the zip."
     echo
